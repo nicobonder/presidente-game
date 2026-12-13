@@ -185,7 +185,6 @@ Para decidir quién comienza se arroja un dado; quien saque el número más alto
 Cada turno el jugador activo tira el dado y avanza según el resultado. Al caer en ciertos casilleros se activan efectos especiales.
 
 ## Casilleros especiales
-
 ### ⭐ Premio
 Levantá una Tarjeta de Premio y seguí sus instrucciones.
 

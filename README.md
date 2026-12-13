@@ -180,3 +180,8 @@ Reemplazá `'none'` con `"url('/board-bg.jpg')"` y poné tu imagen en `frontend/
 - **¿Por qué JSON y no BD para tarjetas?** Con 2000 tarjetas el JSON pesa ~500KB máximo. Se carga una vez en memoria y no requiere queries. Si en el futuro necesitás filtrar por categoría, búsqueda de texto, o estadísticas de uso, ahí sí conviene migrar a SQLite o Postgres.
 - **¿Por qué SQLite?** Para las salas de juego es perfecta: las partidas son efímeras, hay pocas concurrentes, y no necesitás escalar a múltiples servidores. Si en algún momento tenés mucho tráfico, la migración a Postgres con SQLAlchemy async es directa.
 - **Decks de tarjetas:** El servidor maneja el estado de la sala (posiciones, turnos), pero los decks se mezclan en el frontend para simplicidad. En una versión más robusta (anti-trampa), el servidor debería hacer el shuffle y distribuir tarjetas.
+
+
+## Pendientes
+1. Terminar de limpiar codigo CSS: falta  Lobby
+2. Ver si habia dejado listo para que si haya una cola de gente esperando para unirse a salas aleatorias y que las salas se vayan llenando a medida que alguien elige el modo aleatorio. De esa forma si alguien elige ese modo realmente alguna vez va a ser asignado a una sala aleatoria y va a poder jugar. Hoy solo lo uso para el primer jugador pueda entrar y que otros lo encuentren. Como un desconocido puede tener la clave de la sala aleatroria creada a para jugar con amigos, el primero en entrar deberia poder aceptar o rechazar a los que quieren entrar
